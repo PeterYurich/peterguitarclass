@@ -1070,5 +1070,14 @@
             });
         }
     </script>
+    <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+<script>
+  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/c547b851-1004-49ce-88e0-cdc788fe7f7d/config")
+    .then((res) => res.json())
+    .then(({ webchat }) =>
+      VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "c547b851-1004-49ce-88e0-cdc788fe7f7d" })
+    )
+</script>
 </body>
 </html>
