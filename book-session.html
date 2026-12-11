@@ -15,7 +15,7 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
 
-      gtag('config', 'AW-8484728042');
+      gtag('config', 'AW-18399339720');
     </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -123,26 +123,39 @@
 
       Cal.ns.peterguitarclass("ui", {"cssVarsPerTheme":{"light":{"cal-brand":"#1C130D"},"dark":{"cal-brand":"#D97706"}},"hideEventTypeDetails":true,"layout":"month_view"});
       
-      Cal.ns.peterguitarclass("on", {
-        action: "bookingSuccessful",
-        callback: (e) => {
-          console.log("Strategy Session reserved:", e.detail);
-          if (typeof gtag === 'function') {
-            gtag('event', 'booking_created', {
-              transaction_id: e.detail?.data?.uid || Date.now().toString(),
-              event_name: 'Strategy Session'
-            });
-          }
-          if (typeof fbq === 'function') {
-            fbq('trackCustom', 'BookingCreated', {
-              content_name: 'Strategy Session'
-            });
-          }
-          setTimeout(() => {
-            window.location.href = window.location.protocol === 'file:' ? 'thank-you.html' : 'thank-you';
-          }, 1200);
+      // Google Ads conversion: fires ONLY when Cal.com confirms a real booking.
+      // TODO: replace CONVERSION_LABEL with the label from Google Ads
+      // (Goals > Conversions > your action > Tag setup > "send_to": 'AW-.../LABEL').
+      var ADS_SEND_TO = 'AW-18399339720/CONVERSION_LABEL';
+      var bookingTracked = false;
+      var goToThankYou = function () {
+        window.location.href = window.location.protocol === 'file:' ? 'thank-you.html' : 'thank-you';
+      };
+      var onBooked = function (e) {
+        if (bookingTracked) return;
+        bookingTracked = true;
+        var d = (e && e.detail && e.detail.data) || {};
+        var uid = d.uid || (d.booking && d.booking.uid) || String(Date.now());
+        console.log("Strategy Session reserved:", e && e.detail);
+        var redirected = false;
+        var redirectOnce = function () { if (!redirected) { redirected = true; goToThankYou(); } };
+        if (typeof gtag === 'function') {
+          gtag('event', 'conversion', {
+            send_to: ADS_SEND_TO,
+            value: 9.0,
+            currency: 'GBP',
+            transaction_id: uid,
+            event_callback: redirectOnce
+          });
         }
-      });
+        if (typeof fbq === 'function') {
+          fbq('trackCustom', 'BookingCreated', { content_name: 'Strategy Session' });
+        }
+        // Fallback in case the Google tag is blocked or slow
+        setTimeout(redirectOnce, 1500);
+      };
+      Cal.ns.peterguitarclass("on", { action: "bookingSuccessfulV2", callback: onBooked });
+      Cal.ns.peterguitarclass("on", { action: "bookingSuccessful", callback: onBooked });
     </script>
     <script>
         // Clean URLs for GitHub Pages + local file:// compatibility

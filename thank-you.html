@@ -16,11 +16,8 @@
       gtag('js', new Date());
 
       gtag('config', 'AW-18399339720');
-      gtag('event', 'conversion', {
-          'send_to': 'AW-18399339720',
-          'value': 9.0,
-          'currency': 'GBP'
-      });
+      // Conversion is sent from book-session.html on a real Cal.com booking,
+      // not here, so page reloads or direct visits are not counted.
     </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
