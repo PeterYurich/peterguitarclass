@@ -58,6 +58,17 @@
     <meta property="og:title" content="Peter's Guitar Class — Guitar & Ukulele Lessons in Macclesfield">
     <meta property="og:description" content="Personalised guitar & ukulele lessons online and in Macclesfield, Cheshire. Book a £9 Strategy Session.">
     <meta property="og:url" content="https://www.peterguitarclass.com/">
+    <meta property="og:site_name" content="Peter's Guitar Class">
+    <meta property="og:image" content="https://www.peterguitarclass.com/assets/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Peter, guitar teacher, holding a classical guitar in his studio">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Peter's Guitar Class — Guitar & Ukulele Lessons in Macclesfield">
+    <meta name="twitter:description" content="Personalised guitar & ukulele lessons online and in Macclesfield, Cheshire. Book a £9 Strategy Session.">
+    <meta name="twitter:image" content="https://www.peterguitarclass.com/assets/og-image.jpg">
+    <meta name="twitter:image:alt" content="Peter, guitar teacher, holding a classical guitar in his studio">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -90,7 +101,7 @@
     <header class="sticky top-0 z-50 bg-wood-950/95 backdrop-blur-md border-b border-amber-500/20">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20 sm:h-24">
-                <a href="#" class="flex items-center group py-2">
+                <a href="#" class="flex items-center group py-2" aria-label="Peter's Guitar Class — home">
                     <img src="LogoPGC-Transparent-White.png" alt="Peter's Guitar Class Logo" class="h-12 sm:h-16 md:h-[68px] w-auto object-contain transition duration-300 group-hover:opacity-90">
                 </a>
 
@@ -1012,8 +1023,8 @@
         function toggleMobileMenu() {
             const isHidden = mobileMenu.classList.contains('hidden');
             mobileMenu.classList.toggle('hidden');
-            iconOpen.classList.toggle('hidden', !isHidden);
-            iconClose.classList.toggle('hidden', isHidden);
+            iconOpen.classList.toggle('hidden', isHidden);
+            iconClose.classList.toggle('hidden', !isHidden);
             mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
         }
 
