@@ -225,11 +225,16 @@
                     </div>
                 </div>
 
-                <div class="lg:col-span-5">
+                <!-- Big photo: desktop only (phones/tablets show the small avatar at the top) -->
+                <div class="hidden lg:block lg:col-span-5">
                     <div class="relative mx-auto max-w-md">
                         <div class="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-amber-600/30 via-amber-400/10 to-transparent blur-xl"></div>
                         <div class="relative rounded-2xl overflow-hidden border-2 border-amber-500/30 shadow-2xl bg-wood-900">
-                            <img src="chocolate-back.jpg" alt="Peter — Certified Guitar Teacher in Macclesfield" class="w-full h-[460px] sm:h-[510px] object-cover object-top">
+                            <picture>
+                                <!-- don't download the big photo on screens where it is hidden -->
+                                <source media="(max-width: 1023px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAACH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+                                <img src="chocolate-back.jpg" alt="Peter — Certified Guitar Teacher in Macclesfield" class="w-full h-[460px] sm:h-[510px] object-cover object-top">
+                            </picture>
                             <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-wood-950 via-wood-950/80 to-transparent p-5">
                                 <p class="font-serif text-xl font-bold text-white">Peter Yurich</p>
                                 <p class="text-xs text-amber-300/90 uppercase tracking-wider mt-0.5">10+ Years Teaching Experience &bull; Macclesfield, UK</p>
