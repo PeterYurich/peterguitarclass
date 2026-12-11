@@ -19,6 +19,8 @@ npm install          # first time only
 npm run build:css    # = npx tailwindcss -i ./src/tailwind.css -o ./assets/tailwind.css --minify
 ```
 
+After rebuilding, bump the `?v=...` in `<link href="assets/tailwind.css?v=...">` on every page, so phones do not keep the old CSS from cache.
+
 While editing you can keep it rebuilding automatically:
 
 ```bash

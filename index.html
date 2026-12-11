@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=2">
     <link rel="icon" href="favicon.ico?v=2" sizes="any">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2">
-    <link rel="stylesheet" href="assets/tailwind.css">
+    <link rel="stylesheet" href="assets/tailwind.css?v=2026-12-11b">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -47,6 +47,16 @@
         }
         details[open] summary ~ * {
             animation: sweep .28s ease-out;
+        }
+        /* Phones: hero and video read as one block (no second background, no divider) */
+        @media (max-width: 767px) {
+            .hero-video-wrap .hero-section,
+            .hero-video-wrap #video-intro {
+                background: transparent;
+            }
+            .hero-video-wrap .hero-section {
+                border-bottom-width: 0;
+            }
         }
         @keyframes sweep {
             0%   { opacity: 0; transform: translateY(-6px); }
@@ -153,8 +163,10 @@
         </div>
     </header>
 
+    <!-- Hero + video: on phones they share one continuous background (see .hero-video-wrap CSS) -->
+    <div class="hero-video-wrap wood-surface">
     <!-- Hero Section -->
-    <section class="wood-surface text-wood-100 relative overflow-hidden border-b border-amber-500/20">
+    <section class="hero-section wood-surface text-wood-100 relative overflow-hidden border-b border-amber-500/20">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-14 sm:py-14 md:pt-14 md:pb-20 relative z-10">
             <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
                 <div class="lg:col-span-7 space-y-5 sm:space-y-6">
@@ -247,7 +259,7 @@
     </section>
 
     <!-- Video Presentation Section (Version 3 style) -->
-    <section id="video-intro" class="py-14 md:py-20 bg-wood-900 text-wood-100 border-b border-amber-500/20">
+    <section id="video-intro" class="pt-2 pb-14 md:py-20 bg-wood-900 text-wood-100 border-b border-amber-500/20">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <span class="text-xs font-bold uppercase tracking-widest text-amber-400">90-Second Introduction</span>
@@ -275,6 +287,7 @@
             </div>
         </div>
     </section>
+    </div><!-- /hero-video-wrap -->
 
     <!-- Instruments You Can Learn -->
     <section id="lessons" class="py-16 md:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
