@@ -17,7 +17,7 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
 
-      gtag('config', 'AW-8484728042');
+      gtag('config', 'AW-18399339720');
     </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -125,26 +125,26 @@
 
       Cal.ns.peterguitarclass("ui", {"cssVarsPerTheme":{"light":{"cal-brand":"#1C130D"},"dark":{"cal-brand":"#D97706"}},"hideEventTypeDetails":true,"layout":"month_view"});
       
-      Cal.ns.peterguitarclass("on", {
-        action: "bookingSuccessful",
-        callback: (e) => {
-          console.log("Strategy Session reserved:", e.detail);
-          if (typeof gtag === 'function') {
-            gtag('event', 'booking_created', {
-              transaction_id: e.detail?.data?.uid || Date.now().toString(),
-              event_name: 'Strategy Session'
-            });
-          }
-          if (typeof fbq === 'function') {
-            fbq('trackCustom', 'BookingCreated', {
-              content_name: 'Strategy Session'
-            });
-          }
-          setTimeout(() => {
-            window.location.href = window.location.protocol === 'file:' ? 'thank-you.html' : 'thank-you';
-          }, 1200);
+      // Google Ads counts a conversion when /thank-you loads (URL-based "Page load" action).
+      // To count only real bookings, we mark this tab as "booked" here;
+      // thank-you.html loads the Ads tag only when this mark is present, then clears it.
+      var bookingTracked = false;
+      var onBooked = function (e) {
+        if (bookingTracked) return;
+        bookingTracked = true;
+        var d = (e && e.detail && e.detail.data) || {};
+        var uid = d.uid || (d.booking && d.booking.uid) || String(Date.now());
+        console.log("Strategy Session reserved:", e && e.detail);
+        try { sessionStorage.setItem('pgc_booking_uid', uid); } catch (err) {}
+        if (typeof fbq === 'function') {
+          fbq('trackCustom', 'BookingCreated', { content_name: 'Strategy Session' });
         }
-      });
+        setTimeout(function () {
+          window.location.href = window.location.protocol === 'file:' ? 'thank-you.html' : 'thank-you';
+        }, 1200);
+      };
+      Cal.ns.peterguitarclass("on", { action: "bookingSuccessfulV2", callback: onBooked });
+      Cal.ns.peterguitarclass("on", { action: "bookingSuccessful", callback: onBooked });
     </script>
     <script>
         // Clean URLs for GitHub Pages + local file:// compatibility

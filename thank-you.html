@@ -10,19 +10,23 @@
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2">
     <!-- Cookie consent (must load before Google tag) -->
     <script src="consent.js"></script>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18399339720"></script>
+    <!-- Google tag (gtag.js): loaded ONLY right after a real Cal.com booking.
+         Google Ads "Book appointment" is a Page-load conversion on this URL,
+         so direct visits and reloads must not load the tag. -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'AW-18399339720');
-      gtag('event', 'conversion', {
-          'send_to': 'AW-18399339720',
-          'value': 9.0,
-          'currency': 'GBP'
-      });
+      (function () {
+        var uid = null;
+        try { uid = sessionStorage.getItem('pgc_booking_uid'); sessionStorage.removeItem('pgc_booking_uid'); } catch (err) {}
+        if (!uid) return;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18399339720';
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', 'AW-18399339720');
+      })();
     </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
