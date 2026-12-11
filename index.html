@@ -1012,8 +1012,8 @@
         function toggleMobileMenu() {
             const isHidden = mobileMenu.classList.contains('hidden');
             mobileMenu.classList.toggle('hidden');
-            iconOpen.classList.toggle('hidden', !isHidden);
-            iconClose.classList.toggle('hidden', isHidden);
+            iconOpen.classList.toggle('hidden', isHidden);
+            iconClose.classList.toggle('hidden', !isHidden);
             mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
         }
 
