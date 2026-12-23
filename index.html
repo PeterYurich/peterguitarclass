@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=4">
     <link rel="icon" href="favicon.ico?v=4" sizes="any">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=4">
-    <link rel="stylesheet" href="assets/tailwind.css?v=2026-12-23b">
+    <link rel="stylesheet" href="assets/tailwind.css?v=2026-12-23c">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -116,8 +116,8 @@
                 </a>
 
                 <nav class="hidden md:flex items-center gap-6 lg:gap-7 text-sm font-medium text-wood-200/80">
-                    <a href="#approach" class="hover:text-ember-400 transition">What You Get</a>
                     <a href="#reviews" class="hover:text-ember-400 transition">Reviews</a>
+                    <a href="#approach" class="hover:text-ember-400 transition">What You Get</a>
                     <a href="#lessons" class="hover:text-ember-400 transition">Instruments</a>
                     <a href="#levels" class="hover:text-ember-400 transition">Your Level</a>
                     <a href="#about" class="hover:text-ember-400 transition">About Me</a>
@@ -145,8 +145,8 @@
 
         <!-- Mobile Dropdown Navigation -->
         <div id="mobile-menu" class="hidden md:hidden bg-wood-950 border-t border-amber-500/20 px-4 pt-3 pb-6 space-y-1 shadow-2xl">
-            <a href="#approach" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-wood-100 hover:bg-white/5 hover:text-amber-300 transition">What You Get</a>
             <a href="#reviews" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-wood-100 hover:bg-white/5 hover:text-amber-300 transition">Reviews</a>
+            <a href="#approach" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-wood-100 hover:bg-white/5 hover:text-amber-300 transition">What You Get</a>
             <a href="#lessons" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-wood-100 hover:bg-white/5 hover:text-amber-300 transition">Instruments</a>
             <a href="#levels" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-wood-100 hover:bg-white/5 hover:text-amber-300 transition">Your Level</a>
             <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-wood-100 hover:bg-white/5 hover:text-amber-300 transition">About Me</a>
@@ -297,6 +297,133 @@
     </section>
     </div><!-- /hero-video-wrap -->
 
+    <!-- Google reviews carousel: swipe or arrows. Quotes are word for word from Google (read 23 Dec 2026); a cut is marked with … -->
+    <section id="reviews" class="pt-10 pb-12 md:py-16 bg-wood-900 text-wood-100 border-b border-amber-500/20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">What My Students Say</h2>
+                <p class="text-wood-100 text-base mt-2">
+                    <span class="text-amber-400 tracking-wider" aria-hidden="true">★★★★★</span> 5.0 from 20 reviews on Google &middot;
+                    <a href="https://maps.app.goo.gl/krCDhjMdf1Rpmbp7A" target="_blank" rel="noopener noreferrer" class="text-amber-300 underline underline-offset-2 hover:text-amber-200">See them all</a>
+                </p>
+            </div>
+
+            <div id="reviews-track" tabindex="0" role="region" aria-label="Student reviews" class="relative flex gap-5 overflow-x-auto snap-x snap-mandatory pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col snap-start shrink-0 w-[88%] md:w-[calc((100%-2.5rem)/3)]">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Self-taught for many years</p>
+                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;I've played the guitar for many years but am self taught and haven't improved a lot over the last few years. … Since March my technique has improved considerably and I am now sight reading and playing without looking at the strings. It has been a very rewarding and enjoyable experience.&rdquo;</blockquote>
+                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
+                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                        <span class="block font-semibold text-white mt-1">Dave</span>
+                        <span class="block text-sm text-wood-200/80">Google review</span>
+                    </figcaption>
+                </figure>
+                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col snap-start shrink-0 w-[88%] md:w-[calc((100%-2.5rem)/3)]">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Started from scratch</p>
+                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;I had never played the guitar before so we had to start from scratch. I have appreciated the fact the we have concentrated on good technique, and am making very good progress under Peter’s patient guidance&rdquo;</blockquote>
+                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
+                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                        <span class="block font-semibold text-white mt-1">Bill Savin</span>
+                        <span class="block text-sm text-wood-200/80">Google review</span>
+                    </figcaption>
+                </figure>
+                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col snap-start shrink-0 w-[88%] md:w-[calc((100%-2.5rem)/3)]">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Online lessons</p>
+                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;I’ve been taking online guitar lessons with Peter, and it’s been great! He’s a fantastic guitar teacher — very structured and easy to follow. I really enjoy his lessons and see excellent results already!&rdquo;</blockquote>
+                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
+                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                        <span class="block font-semibold text-white mt-1">Nadzeya Kazharnovich</span>
+                        <span class="block text-sm text-wood-200/80">Google review</span>
+                    </figcaption>
+                </figure>
+                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col snap-start shrink-0 w-[88%] md:w-[calc((100%-2.5rem)/3)]">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Pop and country</p>
+                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;I have played the violin since childhood, but I’ve always wanted to learn guitar so I could sing and play at the same time. … The pacing of the lessons and practice feels just right, and I can feel myself improving every day—it’s really fulfilling.&rdquo;</blockquote>
+                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
+                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                        <span class="block font-semibold text-white mt-1">Akina Zhang</span>
+                        <span class="block text-sm text-wood-200/80">Google review</span>
+                    </figcaption>
+                </figure>
+                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col snap-start shrink-0 w-[88%] md:w-[calc((100%-2.5rem)/3)]">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Electric guitar</p>
+                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;We’ve been working together for about a year and a half now, and I’ve improved a lot after hitting a plateau. He’s a great guitar teacher who always adjusts the lessons to what I need and what I’m interested in.&rdquo;</blockquote>
+                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
+                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                        <span class="block font-semibold text-white mt-1">Paul Christian Rajapu</span>
+                        <span class="block text-sm text-wood-200/80">Google review</span>
+                    </figcaption>
+                </figure>
+                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col snap-start shrink-0 w-[88%] md:w-[calc((100%-2.5rem)/3)]">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Fingerpicking and classical</p>
+                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;Through his patient tuition I have seen real improvements in my guitar playing technique and tone.&rdquo;</blockquote>
+                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
+                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                        <span class="block font-semibold text-white mt-1">Karl &amp; Valerie Gregory</span>
+                        <span class="block text-sm text-wood-200/80">Google review</span>
+                    </figcaption>
+                </figure>
+                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col snap-start shrink-0 w-[88%] md:w-[calc((100%-2.5rem)/3)]">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Complete beginner</p>
+                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;Been going to Peter for a few months now, its something I have never done before and because of his calm teaching style I am really getting used to the guitar now.&rdquo;</blockquote>
+                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
+                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                        <span class="block font-semibold text-white mt-1">Gareth Heywood</span>
+                        <span class="block text-sm text-wood-200/80">Google review</span>
+                    </figcaption>
+                </figure>
+                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col snap-start shrink-0 w-[88%] md:w-[calc((100%-2.5rem)/3)]">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Electric guitar</p>
+                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;I have been having electric guitar lessons with Peter for the past year and in that time he took me from barely being able to play chords to complex compositions.&rdquo;</blockquote>
+                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
+                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                        <span class="block font-semibold text-white mt-1">jonathan coetzee</span>
+                        <span class="block text-sm text-wood-200/80">Google review</span>
+                    </figcaption>
+                </figure>
+                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col snap-start shrink-0 w-[88%] md:w-[calc((100%-2.5rem)/3)]">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Electric guitar</p>
+                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;For example, when I struggled with rhythm and found it hard to stay in time, he offered several creative ways to practice - and eventually, I really got it.&rdquo;</blockquote>
+                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
+                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                        <span class="block font-semibold text-white mt-1">Lenara Khamitova</span>
+                        <span class="block text-sm text-wood-200/80">Google review</span>
+                    </figcaption>
+                </figure>
+            </div>
+
+            <div class="flex items-center justify-center gap-5 mt-5">
+                <button id="reviews-prev" type="button" aria-label="Previous reviews" class="w-12 h-12 rounded-full bg-wood-900 border border-amber-500/40 text-amber-300 flex items-center justify-center hover:bg-wood-800 disabled:opacity-40 transition">&#10094;</button>
+                <span id="reviews-count" class="text-sm text-wood-200 tabular-nums min-w-[5.5rem] text-center" aria-live="polite">1 of 9</span>
+                <button id="reviews-next" type="button" aria-label="Next reviews" class="w-12 h-12 rounded-full bg-wood-900 border border-amber-500/40 text-amber-300 flex items-center justify-center hover:bg-wood-800 disabled:opacity-40 transition">&#10095;</button>
+            </div>
+        </div>
+        <script>
+            (function () {
+                var track = document.getElementById('reviews-track'), cards = track.children;
+                var prev = document.getElementById('reviews-prev'), next = document.getElementById('reviews-next');
+                var count = document.getElementById('reviews-count');
+                var smooth = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+                function step() { return cards[1].offsetLeft - cards[0].offsetLeft; }
+                function visible() { return Math.max(1, Math.round(track.clientWidth / step())); }
+                function update() {
+                    var n = visible(), max = track.scrollWidth - track.clientWidth;
+                    var atEnd = track.scrollLeft >= max - 4;
+                    var first = atEnd ? cards.length - n + 1 : Math.round(track.scrollLeft / step()) + 1;
+                    count.textContent = (n > 1 ? first + '\u2013' + (first + n - 1) : first) + ' of ' + cards.length;
+                    prev.disabled = track.scrollLeft < 4;
+                    next.disabled = atEnd;
+                }
+                function go(d) { track.scrollBy({ left: d * step() * visible(), behavior: smooth }); }
+                prev.addEventListener('click', function () { go(-1); });
+                next.addEventListener('click', function () { go(1); });
+                track.addEventListener('scroll', update, { passive: true });
+                window.addEventListener('resize', update);
+                update();
+            })();
+        </script>
+    </section>
+
     <!-- What You Get: the lesson page system is Peter's main difference, so it gets the biggest block on the page -->
     <section id="approach" class="py-12 md:py-24 bg-wood-100/70 border-b border-wood-200">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -425,114 +552,6 @@
                     Book Your £9 Strategy Session &rarr;
                 </a>
             </div>
-        </div>
-    </section>
-
-    <!-- Google reviews: three always visible, the rest open on tap. Quotes are word for word from Google (read 23 Dec 2026); a cut is marked with … -->
-    <section id="reviews" class="py-12 md:py-24 bg-wood-900 text-wood-100 border-b border-amber-500/20">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-10">
-                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Student Feedback</span>
-                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2">What My Students Say</h2>
-                <p class="text-wood-100 text-base mt-3">
-                    <span class="text-amber-400 tracking-wider" aria-hidden="true">★★★★★</span> 5.0 from 20 reviews on Google &middot;
-                    <a href="https://maps.app.goo.gl/krCDhjMdf1Rpmbp7A" target="_blank" rel="noopener noreferrer" class="text-amber-300 underline underline-offset-2 hover:text-amber-200">See them all</a>
-                </p>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-5">
-                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col">
-                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Self-taught for many years</p>
-                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;I've played the guitar for many years but am self taught and haven't improved a lot over the last few years. … Since March my technique has improved considerably and I am now sight reading and playing without looking at the strings. It has been a very rewarding and enjoyable experience.&rdquo;</blockquote>
-                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
-                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-                        <span class="block font-semibold text-white mt-1">Dave</span>
-                        <span class="block text-sm text-wood-200/80">Google review</span>
-                    </figcaption>
-                </figure>
-                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col">
-                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Started from scratch</p>
-                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;I had never played the guitar before so we had to start from scratch. I have appreciated the fact the we have concentrated on good technique, and am making very good progress under Peter’s patient guidance&rdquo;</blockquote>
-                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
-                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-                        <span class="block font-semibold text-white mt-1">Bill Savin</span>
-                        <span class="block text-sm text-wood-200/80">Google review</span>
-                    </figcaption>
-                </figure>
-                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col">
-                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Online lessons</p>
-                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;I’ve been taking online guitar lessons with Peter, and it’s been great! He’s a fantastic guitar teacher — very structured and easy to follow. I really enjoy his lessons and see excellent results already!&rdquo;</blockquote>
-                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
-                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-                        <span class="block font-semibold text-white mt-1">Nadzeya Kazharnovich</span>
-                        <span class="block text-sm text-wood-200/80">Google review</span>
-                    </figcaption>
-                </figure>
-            </div>
-
-            <details class="group mt-5">
-                <summary class="flex items-center justify-center gap-2 py-3 text-base font-semibold text-amber-300 hover:text-amber-200 cursor-pointer">
-                    <span class="group-open:hidden">Show 6 more reviews</span>
-                    <span class="hidden group-open:inline">Show fewer reviews</span>
-                    <svg class="w-5 h-5 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </summary>
-                <div class="grid md:grid-cols-3 gap-5 mt-3">
-                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col">
-                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Pop and country</p>
-                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;I have played the violin since childhood, but I’ve always wanted to learn guitar so I could sing and play at the same time. … The pacing of the lessons and practice feels just right, and I can feel myself improving every day—it’s really fulfilling.&rdquo;</blockquote>
-                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
-                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-                        <span class="block font-semibold text-white mt-1">Akina Zhang</span>
-                        <span class="block text-sm text-wood-200/80">Google review</span>
-                    </figcaption>
-                </figure>
-                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col">
-                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Electric guitar</p>
-                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;We’ve been working together for about a year and a half now, and I’ve improved a lot after hitting a plateau. He’s a great guitar teacher who always adjusts the lessons to what I need and what I’m interested in.&rdquo;</blockquote>
-                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
-                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-                        <span class="block font-semibold text-white mt-1">Paul Christian Rajapu</span>
-                        <span class="block text-sm text-wood-200/80">Google review</span>
-                    </figcaption>
-                </figure>
-                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col">
-                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Fingerpicking and classical</p>
-                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;Through his patient tuition I have seen real improvements in my guitar playing technique and tone.&rdquo;</blockquote>
-                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
-                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-                        <span class="block font-semibold text-white mt-1">Karl &amp; Valerie Gregory</span>
-                        <span class="block text-sm text-wood-200/80">Google review</span>
-                    </figcaption>
-                </figure>
-                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col">
-                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Complete beginner</p>
-                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;Been going to Peter for a few months now, its something I have never done before and because of his calm teaching style I am really getting used to the guitar now.&rdquo;</blockquote>
-                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
-                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-                        <span class="block font-semibold text-white mt-1">Gareth Heywood</span>
-                        <span class="block text-sm text-wood-200/80">Google review</span>
-                    </figcaption>
-                </figure>
-                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col">
-                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Electric guitar</p>
-                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;I have been having electric guitar lessons with Peter for the past year and in that time he took me from barely being able to play chords to complex compositions.&rdquo;</blockquote>
-                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
-                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-                        <span class="block font-semibold text-white mt-1">jonathan coetzee</span>
-                        <span class="block text-sm text-wood-200/80">Google review</span>
-                    </figcaption>
-                </figure>
-                <figure class="wood-card rounded-2xl p-6 sm:p-7 flex flex-col">
-                    <p class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">Electric guitar</p>
-                    <blockquote class="text-base text-wood-100 leading-relaxed flex-1">&ldquo;For example, when I struggled with rhythm and found it hard to stay in time, he offered several creative ways to practice - and eventually, I really got it.&rdquo;</blockquote>
-                    <figcaption class="mt-5 pt-4 border-t border-amber-500/20">
-                        <span class="block text-amber-400 tracking-wider" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-                        <span class="block font-semibold text-white mt-1">Lenara Khamitova</span>
-                        <span class="block text-sm text-wood-200/80">Google review</span>
-                    </figcaption>
-                </figure>
-                </div>
-            </details>
         </div>
     </section>
 
