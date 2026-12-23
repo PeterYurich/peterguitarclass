@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=4">
     <link rel="icon" href="favicon.ico?v=4" sizes="any">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=4">
-    <link rel="stylesheet" href="assets/tailwind.css?v=2026-12-23d">
+    <link rel="stylesheet" href="assets/tailwind.css?v=2026-12-23g">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -302,7 +302,7 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-10">
                 <span class="text-xs font-bold uppercase tracking-widest text-ember-600">What You Get</span>
-                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-wood-900 mt-2">Your Lessons Don&rsquo;t Stop When the Call Ends</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-wood-900 mt-2 [text-wrap:balance]">Your Lessons Don&rsquo;t Stop When the Call Ends</h2>
                 <p class="text-wood-700 text-base sm:text-lg leading-relaxed mt-4">Many teachers give you the lesson and leave the rest to you. Every student of mine gets a private page with everything needed between lessons.</p>
             </div>
 
@@ -314,7 +314,7 @@
                 <video class="lesson-demo hidden md:block w-full h-auto rounded-2xl border border-wood-200 shadow-xl bg-wood-950" width="1920" height="1080" controls muted playsinline preload="none" poster="assets/lesson-page-demo-desktop.jpg" aria-label="Silent demo with captions: how a student uses the lesson page">
                     <source src="assets/lesson-page-demo-desktop.mp4" type="video/mp4">
                 </video>
-                <p class="mt-3 text-center text-sm text-wood-600">A 50-second look at a student page. Alex is a made-up student.</p>
+                <p class="mt-3 text-center text-sm text-wood-600">A 50-second look at a student page. Alex is a made-up student.<br class="hidden sm:block"> Your page opens from a private link on your phone, tablet or computer. No login, no password.</p>
             </div>
             <script>
                 (function () {
@@ -329,11 +329,6 @@
                     document.querySelectorAll('.lesson-demo').forEach(function (v) { io.observe(v); });
                 })();
             </script>
-
-            <div class="wood-surface rounded-2xl p-7 sm:p-9 text-wood-100 border border-amber-500/25 shadow-xl mb-8 text-center">
-                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-3">A Clear Path from Easy to Hard</h3>
-                <p class="text-wood-200 leading-relaxed max-w-3xl mx-auto">Every lesson builds on the last, so nothing important is missed and nothing comes too soon. Your page records every topic we cover, so we always know where you are and what comes next.</p>
-            </div>
 
             <div class="grid md:grid-cols-3 gap-6">
                 <div class="bg-white rounded-2xl p-7 border border-wood-200 shadow-sm [&>p+p]:mt-3">
@@ -363,61 +358,12 @@
                 <div class="bg-white rounded-2xl p-7 border border-wood-200 shadow-sm [&>p+p]:mt-3">
                     <div class="flex items-center justify-between gap-3 mb-4">
                         <span class="font-serif italic font-bold text-2xl text-ember-600">03.</span>
-                        <span class="px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/25 text-amber-900 text-xs font-semibold tracking-wide">Progress Map</span>
+                        <span class="px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/25 text-amber-900 text-xs font-semibold tracking-wide">Student Music Library</span>
                     </div>
-                    <h3 class="font-serif text-2xl font-bold text-wood-900 mb-3">See Exactly Where You Are</h3>
-                    <p class="text-wood-700 text-sm leading-relaxed">Every lesson and every topic on one map: rhythm, chords, reading music, technique.</p>
-                    <p class="text-wood-700 text-sm leading-relaxed">Tap a topic to see each step so far, and what comes next.</p>
+                    <h3 class="font-serif text-2xl font-bold text-wood-900 mb-3">Pick Music You Love, at Your Level</h3>
+                    <p class="text-wood-700 text-sm leading-relaxed">I have recorded a large library of pieces, sorted by level. You listen, choose what you like, and we take it into work together.</p>
+                    <p class="text-wood-700 text-sm leading-relaxed">Lesson time goes to playing, not to choosing what to play. And because you chose the piece, you want to practise it.</p>
                 </div>
-            </div>
-
-            <p class="mt-5 text-center text-sm text-wood-600">Opens from a private link on your phone, tablet or computer. No login, no password.</p>
-
-            <details class="group mt-6 max-w-2xl mx-auto bg-white rounded-2xl border border-wood-200 p-5 shadow-sm">
-                <summary class="flex justify-between items-center font-serif text-lg sm:text-xl font-bold text-wood-900 cursor-pointer">
-                    <span>What does your page look like?</span>
-                    <span class="ml-4 text-ember-600 group-open:rotate-180 transition-transform">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                    </span>
-                </summary>
-                <ul class="mt-4 pt-4 border-t border-wood-200 space-y-2 text-sm sm:text-base text-wood-700 leading-relaxed">
-                    <li><strong class="text-wood-950">Lessons:</strong> every summary, the newest on top.</li>
-                    <li><strong class="text-wood-950">Topic lines:</strong> your progress map.</li>
-                    <li><strong class="text-wood-950">Quiz:</strong> your questions, with explanations.</li>
-                    <li><strong class="text-wood-950">Mini apps:</strong> small tools for your current topic.</li>
-                    <li class="pt-2 text-sm">Your ticks and notes stay on your device. No ads.</li>
-                </ul>
-            </details>
-
-            <div class="mt-8 wood-surface rounded-2xl p-7 sm:p-9 text-wood-100 border border-amber-500/25 shadow-xl">
-                <h3 class="font-serif text-xl sm:text-2xl font-bold text-white text-center mb-6">A Simple Weekly Routine</h3>
-                <ol class="flex flex-col gap-4 md:flex-row md:gap-3">
-                    <li class="flex items-start gap-3 md:flex-col md:items-center md:text-center md:flex-1">
-                        <span class="shrink-0 w-8 h-8 rounded-full bg-amber-500 text-wood-950 font-bold text-sm flex items-center justify-center">1</span>
-                        <span class="text-sm text-wood-100 font-medium">Lesson on Zoom</span>
-                    </li>
-                    <li class="flex items-start gap-3 md:flex-col md:items-center md:text-center md:flex-1">
-                        <span class="shrink-0 w-8 h-8 rounded-full bg-amber-500 text-wood-950 font-bold text-sm flex items-center justify-center">2</span>
-                        <span class="text-sm text-wood-100 font-medium">Summary appears on your page</span>
-                    </li>
-                    <li class="flex items-start gap-3 md:flex-col md:items-center md:text-center md:flex-1">
-                        <span class="shrink-0 w-8 h-8 rounded-full bg-amber-500 text-wood-950 font-bold text-sm flex items-center justify-center">3</span>
-                        <span class="text-sm text-wood-100 font-medium">Homework to train your fingers</span>
-                    </li>
-                    <li class="flex items-start gap-3 md:flex-col md:items-center md:text-center md:flex-1">
-                        <span class="shrink-0 w-8 h-8 rounded-full bg-amber-500 text-wood-950 font-bold text-sm flex items-center justify-center">4</span>
-                        <span class="text-sm text-wood-100 font-medium">Mini apps &amp; quizzes to train your brain</span>
-                    </li>
-                </ol>
-            </div>
-
-            <div class="mt-8 bg-white rounded-2xl p-7 sm:p-9 border-2 border-amber-500/40 shadow-sm md:flex md:items-center md:gap-8">
-                <div class="md:flex-1">
-                    <span class="px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/25 text-amber-900 text-xs font-semibold tracking-wide">Student Music Library</span>
-                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-wood-900 mt-4 mb-3">Pick Music You Love, at Your Level</h3>
-                    <p class="text-wood-700 leading-relaxed">I have recorded a large library of pieces, sorted by level. You listen, choose what you like, and we take it into work together.</p>
-                </div>
-                <p class="text-wood-700 leading-relaxed mt-4 md:mt-0 md:flex-1">Lesson time goes to playing, not to choosing what to play. And because you chose the piece, you want to practise it.</p>
             </div>
 
             <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -433,7 +379,7 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-12">
                 <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Student Feedback</span>
-                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2">What My Students Say About The Lessons</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2 [text-wrap:balance]">What My Students Say About The Lessons</h2>
                 <p class="text-wood-200/80 text-sm sm:text-base mt-2">
                     Real 5-star reviews from students on Google Business Profile.
                 </p>
@@ -837,10 +783,12 @@
                 </div>
 
                 <div class="bg-white rounded-2xl overflow-hidden text-wood-900 border border-wood-200 shadow-xl flex flex-col">
-                    <div class="h-60 overflow-hidden relative">
-                        <img src="Screenshot%20Left%20Hand.jpg" alt="Advanced left-hand guitar technique close-up" class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-wood-950/80 via-transparent to-transparent"></div>
-                        <span class="absolute bottom-4 left-6 px-3 py-1 rounded-full bg-wood-900 text-amber-400 border border-amber-500/40 text-xs font-bold uppercase tracking-wider">Next Level</span>
+                    <div class="h-60 max-[500px]:h-auto max-[500px]:aspect-[1074/1230] overflow-hidden relative">
+                        <picture>
+                            <source media="(max-width: 500px)" srcset="assets/online-lesson-phone.jpg?v=2">
+                            <img src="assets/online-lesson-desktop.jpg?v=2" alt="Online lesson with Peter on Zoom: main camera, close-up of the hands, homework and sheet music" loading="lazy" class="w-full h-full object-cover">
+                        </picture>
+                        <span class="absolute bottom-4 max-[500px]:bottom-auto max-[500px]:top-[36%] left-6 px-3 py-1 rounded-full bg-wood-900 text-amber-400 border border-amber-500/40 text-xs font-bold uppercase tracking-wider">Next Level</span>
                     </div>
                     <div class="p-6 sm:p-8 flex-1">
                         <h3 class="font-serif text-2xl sm:text-3xl font-bold text-wood-900 mb-6">What we focus on for experienced players:</h3>
